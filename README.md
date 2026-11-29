@@ -1,1 +1,3 @@
-# cyber-uni-js-framework-programming-report
+# サイバー大学 - JavaScript フレームワークによる Web プログラミング
+
+レポート用リポジトリ
